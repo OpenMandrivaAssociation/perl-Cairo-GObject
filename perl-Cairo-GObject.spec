@@ -8,12 +8,11 @@
 
 Name:		perl-%{modname}
 Version:	1.005
-Release:	2
-
+Release:	3
 Summary:	Integrate Cairo into the Glib type system
 License:	LGPLv2
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{modname}
+Url:		https://metacpan.org/dist/Cairo-GObject
 Source0:	http://www.cpan.org/modules/by-module/Cairo/%{modname}-%{version}.tar.gz
 
 BuildRequires:	make
